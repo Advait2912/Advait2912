@@ -1,4 +1,4 @@
-![Advait Mishra | Systems, Backend, Databases](./assets/engineering-banner.svg)
+# Advait Mishra
 
 I’m a third-year computer science student at **ABV-IIITM Gwalior** (B.Tech, 2028). I enjoy debugging systems, understanding where performance is lost, and building software that holds up under load.
 
