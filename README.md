@@ -8,14 +8,11 @@ I’m a third-year computer science student at **ABV-IIITM Gwalior** (B.Tech, 20
 
 ---
 
-## Results at a glance
+## Measured results
 
-| **13.1×** | **300 / 300** | **500,500 → 1** |
-| :---: | :---: | :---: |
-| Faster hash-join repro | Orders delivered on AWS | Pruning calls on an unchanged filter |
-| [DataFusion · merged](https://github.com/apache/datafusion/pull/28442) | [Tomato Live · 30.26s](https://github.com/Advait2912/tomato-live) | [DataFusion · open PR](https://github.com/apache/datafusion/pull/28627) |
-
-<sub>Results are workload-specific: local hash-join reproduction; 100-rider AWS HTTPS stress test; isolated row-group pruning microbenchmark.</sub>
+- **[Apache DataFusion #28442](https://github.com/apache/datafusion/pull/28442) (merged):** Cut a multi-column hash-join query from 655.11 ms to 49.88 ms (13.1× faster) by compacting string buffers used in dynamic filters.
+- **[Tomato Live](https://github.com/Advait2912/tomato-live):** Completed all 300 simulated orders in 30.26 seconds on AWS with 100 riders, ranked by proximity and filtered for availability and capacity. Zero duplicate assignments or capacity violations.
+- **[Apache DataFusion #28627](https://github.com/apache/datafusion/pull/28627) (open):** Reduced Parquet row-group pruning from 721.7 ms to 56.6 µs in an isolated benchmark with 1,000 row groups and an unchanged query filter. Replaced 500,500 repeated pruning calls with one batched call.
 
 ## Open source
 
