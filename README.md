@@ -18,12 +18,10 @@ I’m a third-year computer science student at **ABV-IIITM Gwalior** (B.Tech, 20
 
 ### Apache DataFusion · Rust / Arrow / Parquet
 
-| Contribution | What changed |
-| :--- | :--- |
-| [#28442](https://github.com/apache/datafusion/pull/28442) · **Merged** | Reduced redundant buffer-handle cloning in hash-join dynamic filters. Repro: **655.11 ms → 49.88 ms**. |
-| [#28627](https://github.com/apache/datafusion/pull/28627) · **Open** | Batch row-group pruning and skip repeated evaluation when the dynamic predicate is unchanged. Avoid quadratic work in the unchanged-filter case. |
-| [#28539](https://github.com/apache/datafusion/pull/28539) · **Merged** | Fixed an async spill-reader hang on disk-write failure; readers are notified and prior flushed batches can drain. |
-| [#28541](https://github.com/apache/datafusion/pull/28541) · **Merged** | Fixed timestamp-series endpoint loss on overflow and added checked list offsets. |
+- [#28442](https://github.com/apache/datafusion/pull/28442) · **Merged** — Reduced redundant buffer-handle cloning in hash-join dynamic filters. Repro: **655.11 ms → 49.88 ms**.
+- [#28627](https://github.com/apache/datafusion/pull/28627) · **Open** — Batch row-group pruning and skip repeated evaluation when the dynamic predicate is unchanged. Avoid quadratic work in the unchanged-filter case.
+- [#28539](https://github.com/apache/datafusion/pull/28539) · **Merged** — Fixed an async spill-reader hang on disk-write failure; readers are notified and prior flushed batches can drain.
+- [#28541](https://github.com/apache/datafusion/pull/28541) · **Merged** — Fixed timestamp-series endpoint loss on overflow and added checked list offsets.
 
 ### Dapr · Go / distributed systems
 
