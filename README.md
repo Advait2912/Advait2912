@@ -66,6 +66,3 @@ I’m a third-year computer science student at **ABV-IIITM Gwalior** (B.Tech, 20
 - [Codeforces algorithm write-up](https://codeforces.com/blog/entry/154439) — greedy reasoning and an O(n) solution.
 - [Codeforces profile](https://codeforces.com/profile/Advait2912)
 
----
-
-<sub>Interested in database internals, distributed systems, infrastructure, and performance engineering. Open to 2027 internships.</sub>
