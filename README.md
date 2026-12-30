@@ -41,7 +41,7 @@ I’m a third-year computer science student at **ABV-IIITM Gwalior** (B.Tech, 20
 | **[Tomato Live](https://github.com/Advait2912/tomato-live)** | Real-time order dispatch backend on AWS. FastAPI, PostGIS, Redis GEO, async workers, signed payment webhooks and SSE. [Architecture](https://github.com/Advait2912/tomato-live/blob/main/ARCHITECTURE.md) · [Benchmarks & setup](https://github.com/Advait2912/tomato-live#readme) |
 | **[OscilloScope](https://github.com/Advait2912/OscilloScope)** | Wireless handheld oscilloscope using STM32 + ESP32, custom data-transfer protocol and Flutter waveform display. |
 | **[Mayhem Command Center](https://github.com/Advait2912/Mayhem-Command-Center)** | Event-driven traffic forecasting and resource recommendation pipeline. FastAPI, XGBoost/CatBoost, graph routing and React/TypeScript. |
-| **[CyberSim AI](https://github.com/Advait2912/Cyber)** | Collaborative simulation platform with graph-based environment state, a LangGraph analyst and human-approved actions. [My upstream PRs](https://github.com/aditya0si/Cyber/pulls?q=is%3Apr+author%3AAdvait2912) |
+| **[Raven](https://github.com/Advait2912/Raven)** | AI-assisted security learning lab. Deterministic scope and authorization checks, structured evidence, citation-checked Ollama explanations, and an interactive IDOR remediation demo. |
 
 ## More work
 
@@ -57,7 +57,6 @@ I’m a third-year computer science student at **ABV-IIITM Gwalior** (B.Tech, 20
 <summary><b>Applied AI & full-stack projects</b></summary>
 
 - [Vapor Deck](https://github.com/Advait2912/Vapor_Deck) — web-native slide generation with live streaming and vision-based layout review.
-- [Raven](https://github.com/Advait2912/Raven) — controlled security learning lab with evidence-grounded AI explanations.
 
 </details>
 
